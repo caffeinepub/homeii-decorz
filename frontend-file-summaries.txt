@@ -1,0 +1,14 @@
+{
+  "frontend/src/index.css": "Global styles with warm home decor OKLCH color system, imports Playfair Display, Cormorant Garamond, and Lato fonts from Google Fonts, sets body/heading font families, and defines light/dark mode tokens for terracotta, sage, gold, and cream palettes.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom font families (Playfair Display, Cormorant Garamond, Lato), full terracotta/sage/gold/cream color scales, warm box shadows, and fade animation keyframes for the home decor theme.",
+  "frontend/src/data/products.ts": "Static product data array with 6 home decor items (pillow, vases, blanket, candles, clock, plant), each with id, name, description, price, Amazon affiliate URL, image path, category, and optional badge.",
+  "frontend/src/components/Navbar.tsx": "Responsive sticky navigation bar with Homeii Decorz logo, desktop anchor nav links, mobile hamburger menu, and a \"Shop Now\" CTA button that becomes opaque with a warm shadow on scroll.",
+  "frontend/src/components/Hero.tsx": "Full-viewport hero section with the hero banner background image, warm overlay gradient, Homeii Decorz brand name in Playfair Display, italic tagline, and two CTA buttons with smooth scroll behavior.",
+  "frontend/src/components/ProductCard.tsx": "Reusable product card component displaying image, badge, category, name, description, price, and an Amazon affiliate \"Shop on Amazon\" button that opens in a new tab.",
+  "frontend/src/components/ProductGrid.tsx": "\"Our Collections\" section rendering a responsive 1/2/3-column grid of ProductCard components with a section header and a \"Browse All on Amazon\" CTA link.",
+  "frontend/src/components/AboutSection.tsx": "Two-column \"Our Story\" section with brand mission text, decorative image grid, floating product count badge, and a 4-column feature highlights grid with icons for Curated Selection, Quality Products, Easy Shopping, and Sustainable Choices.",
+  "frontend/src/components/NewsletterSignup.tsx": "Client-side newsletter signup section with email validation, success state with animated confirmation, and decorative background blur elements on a terracotta background.",
+  "frontend/src/components/Footer.tsx": "Full footer with brand logo, navigation links, shop category links, social media icons (Instagram, Facebook, Pinterest), Amazon affiliate disclosure, copyright, and caffeine.ai attribution with UTM tracking.",
+  "frontend/src/App.tsx": "Root application component composing Navbar, Hero, ProductGrid, AboutSection, NewsletterSignup, and Footer in a full-page single-scroll layout.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file noting no backend queries are needed since all data is static."
+}

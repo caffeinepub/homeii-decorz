@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as a placeholder backend with no implemented functionality.",
+  "feature_evidence.json": "Feature evidence report mapping implemented features (hero section, navbar, product grid, about section, etc.) to their source files, components, and test IDs with confidence levels.",
+  "frontend-file-summaries.txt": "JSON document containing one-line summaries of each frontend source file, describing their purpose within the Homeii Decorz home decor affiliate site.",
+  "frontend/index.css": "Base Tailwind CSS file defining OKLCH CSS custom properties for light and dark mode color tokens including backgrounds, borders, charts, and sidebar variables.",
+  "frontend/index.html": "HTML entry point for the Homeii Decorz React app, mounting the app into a root div and loading the main TypeScript module.",
+  "frontend/src/App.tsx": "Root React component that composes Navbar, Hero, ProductGrid, AboutSection, NewsletterSignup, and Footer into a single full-page scrollable layout.",
+  "frontend/src/components/AboutSection.tsx": "Two-column 'Our Story' section featuring brand mission text, a decorative image grid, a floating product count badge, and a four-item feature highlights grid with Lucide icons.",
+  "frontend/src/components/Footer.tsx": "Full-page footer with brand logo, smooth-scroll navigation links, shop category links, social media icons (Instagram, Facebook, Pinterest), and an Amazon affiliate disclosure.",
+  "frontend/src/components/Hero.tsx": "Full-viewport hero section with a background image, warm gradient overlays, the Homeii Decorz brand name, an italic tagline, and two CTA buttons with smooth scroll behavior.",
+  "frontend/src/components/Navbar.tsx": "Responsive fixed navbar with scroll-aware styling, smooth-scroll navigation links, a 'Shop Now' CTA button, and a collapsible mobile menu.",
+  "frontend/src/components/NewsletterSignup.tsx": "Email newsletter signup section with client-side validation, a success confirmation state, and decorative background elements.",
+  "frontend/src/components/ProductCard.tsx": "Card component that displays a single product's image, name, description, price, optional badge, and an affiliate link to Amazon.",
+  "frontend/src/components/ProductGrid.tsx": "Section component that renders all products in a responsive grid using ProductCard, with a header and a 'Browse All on Amazon' CTA.",
+  "frontend/src/data/products.ts": "Defines the Product TypeScript interface and exports a static array of six home décor products with affiliate URLs and image paths.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and caches an ICP backend actor (anonymous or authenticated) using React Query, invalidating dependent queries when the identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an InternetIdentityProvider context and useInternetIdentity hook for managing ICP Internet Identity login, logout, and identity state via AuthClient.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder module indicating no backend queries are needed since all data is served statically from the products data file.",
+  "frontend/src/index.css": "Global CSS file that imports Google Fonts (Playfair Display, Lato, Cormorant Garamond), sets up Tailwind directives, and defines OKLCH-based CSS custom properties for light and dark themes including colors, radius, and sidebar tokens.",
+  "frontend/src/main.tsx": "React app entry point that wraps the App component with QueryClientProvider (React Query) and InternetIdentityProvider before mounting to the DOM.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the default theme with custom font families, OKLCH-based semantic color tokens (terracotta, sage, gold, cream), and plugins for typography, container queries, and animations.",
+  "project_state.json": "Project state metadata file describing the 'Homeii Decorz' home decor affiliate marketing website, including its architecture, implemented features, required images, and design theme notes."
+}

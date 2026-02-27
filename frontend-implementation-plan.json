@@ -1,0 +1,165 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Homeii Decorz – Home Decor Affiliate Advertising Website",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create a full-page hero section on the homepage with background image, brand name, tagline, and CTA button",
+      "acceptanceCriteria": [
+        "Hero section occupies the full viewport height on load",
+        "Business name 'Homeii Decorz' is clearly visible in the hero",
+        "A CTA button scrolls smoothly to the product section"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "create",
+          "description": "Create a full-viewport hero section component with the generated hero banner image (frontend/public/assets/generated/hero-banner.dim_1920x1080.png), 'Homeii Decorz' brand name, tagline about home decor, and a CTA button that scrolls smoothly to the product listings section using anchor navigation"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Hero component at the top of the homepage layout"
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Build a responsive sticky navigation bar with brand logo and anchor navigation links",
+      "acceptanceCriteria": [
+        "Navigation bar is visible and sticky on scroll",
+        "'Homeii Decorz' brand name/logo appears in the nav",
+        "All nav links are functional anchor links to page sections",
+        "Navigation collapses to a hamburger menu on mobile"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "create",
+          "description": "Create a responsive sticky navigation bar displaying the Homeii Decorz logo (frontend/public/assets/generated/homeii-logo.dim_400x120.png) and anchor navigation links (Home, Collections, About, Contact). Implement a mobile hamburger menu that collapses on smaller screens"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Navbar component at the top of the application layout, before all other content"
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create a responsive product grid with affiliate product cards linking to Amazon",
+      "acceptanceCriteria": [
+        "Product grid shows at least 6 placeholder product cards in a responsive grid (1 col mobile, 2 col tablet, 3 col desktop)",
+        "Each card has an image, name, description, price, and 'Shop on Amazon' CTA button",
+        "Each 'Shop on Amazon' button opens the affiliate URL in a new tab",
+        "Product data (name, description, price, affiliate URL, image) is defined in a single editable static array/config file"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/data/products.ts",
+          "operation": "create",
+          "description": "Create a static array of product objects with fields: id, name, description, price, affiliateUrl (Amazon placeholder with tag=homeii-20), and imageUrl. Include 6 products using the generated product images: frontend/public/assets/generated/product-pillow.dim_600x600.png, frontend/public/assets/generated/product-vases.dim_600x600.png, frontend/public/assets/generated/product-blanket.dim_600x600.png, frontend/public/assets/generated/product-candles.dim_600x600.png, frontend/public/assets/generated/product-clock.dim_600x600.png, and frontend/public/assets/generated/product-plant.dim_600x600.png"
+        },
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "create",
+          "description": "Create a reusable ProductCard component that accepts product props (image, name, description, price, affiliateUrl) and renders them in a styled card with a 'Shop on Amazon' button. The button opens the affiliate URL in a new tab with target='_blank' and rel='noopener noreferrer'"
+        },
+        {
+          "path": "frontend/src/components/ProductGrid.tsx",
+          "operation": "create",
+          "description": "Create a ProductGrid component ('Our Collections' section) that imports the products array from frontend/src/data/products.ts and renders a responsive grid of ProductCard components (1 column on mobile, 2 on tablet, 3 on desktop)"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the ProductGrid component below the Hero section with an id attribute to enable anchor scrolling from the hero CTA"
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add an About/Why Choose Us section describing the brand mission with feature highlights",
+      "acceptanceCriteria": [
+        "Section contains at least 3 feature highlights (e.g., Curated Selection, Quality Products, Easy Shopping)",
+        "Each highlight has an icon, heading, and short description"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AboutSection.tsx",
+          "operation": "create",
+          "description": "Create an About or 'Why Choose Us' section component with a brief brand mission statement about curating beautiful home decor items. Include at least 3 feature highlights (e.g., Curated Selection, Quality Products, Easy Shopping), each with an icon, heading, and short description"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the AboutSection component between the ProductGrid and newsletter sections with an id attribute for anchor navigation"
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create a client-side newsletter signup section with email input and success message",
+      "acceptanceCriteria": [
+        "Email input field and Subscribe button are displayed",
+        "On submit, a success confirmation message is shown to the user",
+        "No backend call is made — purely client-side"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/NewsletterSignup.tsx",
+          "operation": "create",
+          "description": "Create a newsletter signup component with an email input field and Subscribe button. On form submit, prevent default and display a client-side success message (no backend call). Handle basic email validation before showing success"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the NewsletterSignup component below the AboutSection with an id attribute for potential anchor navigation"
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Add a footer with brand name, navigation links, social icons, and Amazon affiliate disclosure",
+      "acceptanceCriteria": [
+        "Footer displays the full Amazon affiliate disclosure text",
+        "Footer includes brand name and navigation links",
+        "Footer includes social media placeholder icons"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create a footer component displaying the 'Homeii Decorz' brand name, anchor navigation links matching the navbar (Home, Collections, About, Contact), social media placeholder icons, and the full Amazon affiliate disclosure: 'Homeii Decorz is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com.'"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Footer component at the bottom of the application layout, after all other content sections"
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Apply a warm, elegant home decor visual theme with custom color palette and typography",
+      "acceptanceCriteria": [
+        "Color palette consistently uses warm neutrals (cream/ivory background), earthy accent colors (terracotta or sage), and gold highlights",
+        "Heading typography uses a serif or premium display font",
+        "All sections share a cohesive visual style with consistent spacing, rounded cards, and subtle shadows"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend the Tailwind theme with a custom color palette of warm neutrals (cream, ivory, warm white as background colors), earthy accent colors (terracotta, sage green), and muted gold highlights. Add custom font families with a serif or elegant display font for headings and a clean sans-serif for body text"
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Apply global styles using the custom Tailwind theme colors and typography. Set base body background to warm neutral tones, import the custom fonts if needed via Google Fonts or local assets, and ensure consistent spacing and shadow utilities are available throughout"
+        }
+      ]
+    }
+  ]
+}

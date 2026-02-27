@@ -1,0 +1,140 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-full-page-hero-section-on-the-homepage-with-a-large-background-image-the-homeii-decorz-brand-name-prominently-displayed-a-tagline-about-home-decor-and-a-call-to-action-button-that-scrolls-to-the-product-listings",
+      "featureTitle": "Create a full-page hero section on the homepage with a large background image, the 'Homeii Decorz' brand name prominently displayed, a tagline about home decor, and a call-to-action button that scrolls to the product listings.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Hero.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-responsive-navigation-bar-at-the-top-of-every-page-displaying-the-homeii-decorz-logo-brand-name-and-navigation-links-home-collections-about-and-contact-all-single-page-anchor-links",
+      "featureTitle": "Build a responsive navigation bar at the top of every page displaying the 'Homeii Decorz' logo/brand name and navigation links: Home, Collections, About, and Contact (all single-page anchor links).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Navbar.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-featured-product-grid-section-our-collections-that-displays-home-decor-product-cards-each-card-must-include-a-product-image-product-name-short-description-price-label-and-an-shop-on-amazon-button-that-links-to-a-placeholder-amazon-affiliate-url-e-g-https-www-amazon-com-dp-example-tag-homeii-20-the-product-data-should-be-stored-as-a-static-array-in-the-frontend-so-the-user-can-easily-update-product-entries-and-affiliate-links",
+      "featureTitle": "Create a featured product grid section ('Our Collections') that displays home decor product cards. Each card must include a product image, product name, short description, price label, and an 'Shop on Amazon' button that links to a placeholder Amazon affiliate URL (e.g., https://www.amazon.com/dp/EXAMPLE?tag=homeii-20). The product data should be stored as a static array in the frontend so the user can easily update product entries and affiliate links.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ProductCard.tsx",
+        "frontend/src/components/ProductGrid.tsx",
+        "frontend/src/data/products.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-why-choose-us-or-about-section-on-the-homepage-that-briefly-describes-the-homeii-decorz-brand-mission-curating-beautiful-home-decor-items-to-transform-living-spaces-with-decorative-icons-or-illustrations",
+      "featureTitle": "Add a 'Why Choose Us' or 'About' section on the homepage that briefly describes the Homeii Decorz brand mission — curating beautiful home decor items to transform living spaces — with decorative icons or illustrations.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/AboutSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-newsletter-signup-contact-section-with-an-email-input-and-a-subscribe-button-frontend-only-no-backend-persistence-required-just-a-success-message-on-submit",
+      "featureTitle": "Create a newsletter signup / contact section with an email input and a 'Subscribe' button (frontend-only, no backend persistence required — just a success message on submit).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/NewsletterSignup.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-footer-with-the-homeii-decorz-name-navigation-links-social-media-icon-placeholders-and-a-mandatory-amazon-affiliate-disclosure-statement-homeii-decorz-is-a-participant-in-the-amazon-services-llc-associates-program-an-affiliate-advertising-program-designed-to-provide-a-means-for-sites-to-earn-advertising-fees-by-advertising-and-linking-to-amazon-com",
+      "featureTitle": "Add a footer with the 'Homeii Decorz' name, navigation links, social media icon placeholders, and a mandatory Amazon affiliate disclosure statement: 'Homeii Decorz is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com.'",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Footer.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-warm-elegant-home-decor-visual-theme-consistently-across-the-entire-site-use-a-palette-of-warm-neutrals-cream-ivory-warm-white-earthy-terracotta-or-sage-green-accents-and-muted-gold-highlights-typography-should-feel-refined-and-inviting-a-serif-or-elegant-sans-serif-for-headings-and-a-clean-readable-font-for-body-text-the-overall-layout-should-feel-like-a-premium-home-lifestyle-brand",
+      "featureTitle": "Apply a warm, elegant home decor visual theme consistently across the entire site. Use a palette of warm neutrals (cream, ivory, warm white), earthy terracotta or sage green accents, and muted gold highlights. Typography should feel refined and inviting — a serif or elegant sans-serif for headings and a clean readable font for body text. The overall layout should feel like a premium home lifestyle brand.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

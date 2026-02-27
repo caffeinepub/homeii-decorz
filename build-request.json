@@ -1,0 +1,157 @@
+{
+  "kind": "build_request",
+  "title": "Homeii Decorz – Home Decor Affiliate Advertising Website",
+  "projectName": "Homeii Decorz",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a full-page hero section on the homepage with a large background image, the 'Homeii Decorz' brand name prominently displayed, a tagline about home decor, and a call-to-action button that scrolls to the product listings.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Create a website for advertising home decor items , business name is Homeii Decorz"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section occupies the full viewport height on load",
+        "Business name 'Homeii Decorz' is clearly visible in the hero",
+        "A CTA button scrolls smoothly to the product section"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Build a responsive navigation bar at the top of every page displaying the 'Homeii Decorz' logo/brand name and navigation links: Home, Collections, About, and Contact (all single-page anchor links).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "business name is Homeii Decorz"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation bar is visible and sticky on scroll",
+        "'Homeii Decorz' brand name/logo appears in the nav",
+        "All nav links are functional anchor links to page sections",
+        "Navigation collapses to a hamburger menu on mobile"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a featured product grid section ('Our Collections') that displays home decor product cards. Each card must include a product image, product name, short description, price label, and an 'Shop on Amazon' button that links to a placeholder Amazon affiliate URL (e.g., https://www.amazon.com/dp/EXAMPLE?tag=homeii-20). The product data should be stored as a static array in the frontend so the user can easily update product entries and affiliate links.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "i will put affiliate account links of amazon in it"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Product grid shows at least 6 placeholder product cards in a responsive grid (1 col mobile, 2 col tablet, 3 col desktop)",
+        "Each card has an image, name, description, price, and 'Shop on Amazon' CTA button",
+        "Each 'Shop on Amazon' button opens the affiliate URL in a new tab",
+        "Product data (name, description, price, affiliate URL, image) is defined in a single editable static array/config file"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add a 'Why Choose Us' or 'About' section on the homepage that briefly describes the Homeii Decorz brand mission — curating beautiful home decor items to transform living spaces — with decorative icons or illustrations.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "advertising home decor items"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section contains at least 3 feature highlights (e.g., Curated Selection, Quality Products, Easy Shopping)",
+        "Each highlight has an icon, heading, and short description"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create a newsletter signup / contact section with an email input and a 'Subscribe' button (frontend-only, no backend persistence required — just a success message on submit).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Email input field and Subscribe button are displayed",
+        "On submit, a success confirmation message is shown to the user",
+        "No backend call is made — purely client-side"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Add a footer with the 'Homeii Decorz' name, navigation links, social media icon placeholders, and a mandatory Amazon affiliate disclosure statement: 'Homeii Decorz is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com.'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "i will put affiliate account links of amazon in it"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer displays the full Amazon affiliate disclosure text",
+        "Footer includes brand name and navigation links",
+        "Footer includes social media placeholder icons"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Apply a warm, elegant home decor visual theme consistently across the entire site. Use a palette of warm neutrals (cream, ivory, warm white), earthy terracotta or sage green accents, and muted gold highlights. Typography should feel refined and inviting — a serif or elegant sans-serif for headings and a clean readable font for body text. The overall layout should feel like a premium home lifestyle brand.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "colour and theme would be according to the home decor"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color palette consistently uses warm neutrals (cream/ivory background), earthy accent colors (terracotta or sage), and gold highlights",
+        "Heading typography uses a serif or premium display font",
+        "All sections share a cohesive visual style with consistent spacing, rounded cards, and subtle shadows"
+      ]
+    }
+  ],
+  "constraints": [
+    "All Amazon affiliate links must open in a new browser tab (target='_blank' with rel='noopener noreferrer')",
+    "No backend persistence is required — all product data and content is static on the frontend",
+    "The affiliate disclosure must be clearly visible in the footer on every page view"
+  ],
+  "nonGoals": [
+    "User authentication or login system",
+    "Shopping cart or checkout functionality",
+    "Backend product management or CMS",
+    "Real-time inventory or pricing fetched from Amazon API",
+    "Payments or order processing"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Elegant home decor hero banner with a cozy living room scene featuring warm lighting, neutral furniture, decorative cushions, candles, and plants in earthy tones (hero-banner.dim_1920x1080.png)",
+      "Homeii Decorz brand logo with a minimal house or leaf icon in warm gold and cream tones on a transparent background (homeii-logo.dim_400x120.png)",
+      "Home decor product placeholder — a decorative throw pillow in warm terracotta tones on a neutral sofa (product-pillow.dim_600x600.png)",
+      "Home decor product placeholder — a set of minimalist ceramic vases in cream and sage green on a wooden shelf (product-vases.dim_600x600.png)",
+      "Home decor product placeholder — a cozy knit wool blanket in warm beige draped over an armchair (product-blanket.dim_600x600.png)",
+      "Home decor product placeholder — a warm-toned scented candle set with botanical elements on a marble surface (product-candles.dim_600x600.png)",
+      "Home decor product placeholder — a rustic wooden wall clock with gold accents on a light textured wall (product-clock.dim_600x600.png)",
+      "Home decor product placeholder — a lush indoor potted plant in a terracotta pot on a white surface (product-plant.dim_600x600.png)"
+    ],
+    "edits": []
+  }
+}
